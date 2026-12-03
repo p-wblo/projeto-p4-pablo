@@ -1,2 +1,0 @@
-# Especificacao do problema
-
